@@ -13,3 +13,5 @@
 <a href="https://github.com/mustafakemalz/spiderman-remastered-turkce-yama"><img src="./assets/w4.svg" width="100%" alt="Spider-Man TR patch: Turkish localization, no DLL injection"></a>
 <a href="https://github.com/mustafakemalz/isimsehir"><img src="./assets/w5.svg" width="100%" alt="İsim Şehir: Online multiplayer word game"></a>
 <a href="https://github.com/mustafakemalz/www.seyyahenerji.com"><img src="./assets/w6.svg" width="100%" alt="Seyyah Enerji: Company website"></a>
+
+<!-- Design follows muskz.tech -->
